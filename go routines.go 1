@@ -1,0 +1,10 @@
+package main 
+import ("fmt" "time"\)
+func sayHello() {
+    fmt.Println("Hello from goroutines")
+}
+func main() {
+    go sayHello()
+    time.sleep(3 * time.second)
+    fmt.println("main finished")
+}

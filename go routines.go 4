@@ -1,0 +1,10 @@
+package main 
+import ("fmt" "time")
+func sayJhansi() {
+    fmt.println("jhansi from goroutines")
+}
+func main () {
+    go sayJhansi ()
+    time.sleep(3 * time.second)
+    fmt.println("main finished")
+}
